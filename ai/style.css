@@ -15,3 +15,11 @@ dialog{width:min(720px,calc(100% - 32px));max-height:90vh;border:1px solid var(-
 @media(max-width:350px){.map-grid{grid-template-columns:1fr}.brand small{display:none}.options.vis{grid-template-columns:1fr}.options.vis .option{flex-direction:row;text-align:left}.options.vis .option .tick{position:static}.top-actions{gap:3px}.step-list{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.level-card:hover{transform:none}}
 [hidden]{display:none!important}
+/* Photorealistic original assets, atlas keeps image tiles local and lightweight. */
+.photo-hero{aspect-ratio:3/2;object-fit:cover;border-radius:26px;box-shadow:0 20px 52px #061a1470;border:1px solid #ffffff45;background:#1d5245}
+.photo-sprite{display:block;background-image:url("assets/buch-atlas.webp");background-size:300% 300%;background-position:var(--sprite-x) var(--sprite-y);background-repeat:no-repeat;width:100%;height:100%;aspect-ratio:1;border-radius:inherit;background-color:#e4e9df}
+.tile-visual{overflow:hidden;border:1px solid #cfdfd5;box-shadow:inset 0 0 0 1px #ffffff80}
+.quest-header .mascot{overflow:hidden;border:2px solid #d4e8db;background:#d5edd5}.quest-header .avatar-photo{height:100%;width:100%;border-radius:inherit}
+.intro-banner .mascot{height:min(29vw,250px);width:min(29vw,250px);justify-self:center;border:2px solid #c2e1cb;border-radius:24px;overflow:hidden;box-shadow:0 13px 35px #09291e40}
+.intro-banner .avatar-photo{width:100%;height:100%}.options.vis .option{gap:14px}.options.vis .option .tile-visual{width:97px;height:97px}
+@media(max-width:720px){.intro-banner .mascot{width:170px;height:170px}.options.vis .option .tile-visual{width:88px;height:88px}.photo-hero{border-radius:20px;max-height:255px;min-height:0}.hero-inner{padding-bottom:22px}}
