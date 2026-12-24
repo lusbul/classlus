@@ -23,3 +23,6 @@ dialog{width:min(720px,calc(100% - 32px));max-height:90vh;border:1px solid var(-
 .intro-banner .mascot{height:min(29vw,250px);width:min(29vw,250px);justify-self:center;border:2px solid #c2e1cb;border-radius:24px;overflow:hidden;box-shadow:0 13px 35px #09291e40}
 .intro-banner .avatar-photo{width:100%;height:100%}.options.vis .option{gap:14px}.options.vis .option .tile-visual{width:97px;height:97px}
 @media(max-width:720px){.intro-banner .mascot{width:170px;height:170px}.options.vis .option .tile-visual{width:88px;height:88px}.photo-hero{border-radius:20px;max-height:255px;min-height:0}.hero-inner{padding-bottom:22px}}
+/* A compact, non-interactive mission introduction: one clear start action. */
+@media(max-width:720px){.intro-banner{grid-template-columns:minmax(0,1fr) 105px;gap:12px;padding:21px 17px}.intro-banner .mascot{width:105px;height:105px;border-radius:17px}.intro-banner h1{font-size:clamp(26px,7vw,35px);margin:8px 0}.intro-banner p{font-size:15px;line-height:1.4;margin:0}.intro-banner .label{font-size:11px;letter-spacing:.05em}.intro-body p{font-size:15px;margin:10px 0}.intro-body .actions{margin-top:16px}.intro-body .primary{min-height:49px}}
+@media(max-width:350px){.intro-banner{grid-template-columns:minmax(0,1fr) 82px;gap:9px}.intro-banner .mascot{width:82px;height:82px}}
